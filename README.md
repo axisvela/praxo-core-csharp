@@ -11,7 +11,7 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 | Install | `dotnet add package Praxo.Core --version 0.11.1` |
 | Source version | `0.12.0` |
 | Published version | `0.11.1` |
-| Publication status | source tag csharp/v0.12.0; NuGet remains 0.11.1 |
+| Publication status | published 0.11.1 on NuGet; source tag csharp/v0.12.0 |
 | Canonical source tag | [`csharp/v0.12.0`](https://github.com/axisvela/praxo-core/tree/csharp/v0.12.0) |
 | Tier | Core |
 | Contract | `SPEC_VERSION` `0.2.0` |
