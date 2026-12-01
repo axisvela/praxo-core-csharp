@@ -76,6 +76,7 @@ Runnable examples live under [`language/csharp/examples`](language/csharp/exampl
 | [live-model](language/csharp/examples/live-model) | This example uses published NuGet `Praxo.Core==0.12.0` to connect the C# Core to an OpenAI-compatible endpoint and registers one low-risk `get_time` tool. |
 | [mcp](language/csharp/examples/mcp) | This example uses published NuGet `Praxo.Core==0.12.0` with an in-process MCP transport. It exercises the same `initialize`, `tools/list`, and `tools/call` flow as a stdio session without requiring another runtime. |
 | [provider-fallback](language/csharp/examples/provider-fallback) | This example uses published NuGet `Praxo.Core==0.12.0` to fall back to a second model when the primary model call fails. |
+| [remote-workspace](language/csharp/examples/remote-workspace) |  |
 | [retry](language/csharp/examples/retry) | This example uses published NuGet `Praxo.Core==0.12.0` to retry transient model failures without changing the agent loop. |
 | [service](language/csharp/examples/service) | This example embeds published NuGet `Praxo.Core==0.12.0` in a standard-library TCP/HTTP service. The application supplies a principal and tenant, restricts tools, and returns JSON. |
 | [session-checkpoint](language/csharp/examples/session-checkpoint) | This example uses published NuGet `Praxo.Core==0.12.0` to save and restore a multi-turn conversation across two agent runs. The checkpoint allowlist encodes the session message history; the store is a teaching in-memory implementation. |
