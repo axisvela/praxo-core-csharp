@@ -52,7 +52,7 @@ See the [full C# README](language/csharp/README.md) for complete installation, b
 
 | Capability | Status | Detail |
 | --- | --- | --- |
-| OpenAI-compatible model | native | `Praxo.Core.OpenAiCompatible` |
+| OpenAI-compatible model | native | `Praxo.Core.OpenAiCompatible`; 16 MiB success responses, 64 KiB bounded error diagnostics |
 | Anthropic model | native | `Praxo.Core.AnthropicModel`; SSE streaming reassembly |
 | Gemini model | native | `Praxo.Core.GeminiModel`; SSE streaming |
 | MCP client | native | `Praxo.Core.Adapters.McpClient`; stdio, plus `McpStreamableHttpTransport` for Streamable HTTP 2025-03-26 |
