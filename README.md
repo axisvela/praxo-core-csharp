@@ -14,7 +14,7 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 | Publication status | published 0.23.0 on NuGet; source tag csharp/v0.23.0; portable configuration; Praxo.Core.Kelivela 0.1.0 published |
 | Canonical source tag | [`csharp/v0.23.0`](https://github.com/axisvela/praxo-core/tree/csharp/v0.23.0) |
 | Tier | Core |
-| Contract | `SPEC_VERSION` `0.3.0` |
+| Contract | `SPEC_VERSION` `0.4.0` |
 | Documentation | https://axisvela.github.io/praxo-core/languages/csharp/ |
 | License | MIT |
 
