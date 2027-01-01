@@ -9,12 +9,12 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 | Package | `Praxo.Core` |
 | Registry | [NuGet](https://www.nuget.org/packages/Praxo.Core) |
 | Install | `dotnet add package Praxo.Core` |
-| Current version | `0.25.0` |
+| Current version | `0.26.0` |
 | Registry publication | published |
-| Publication status | published 0.25.0 on NuGet; source tag csharp/v0.25.0; portable configuration; Praxo.Core.Kelivela 0.1.0 published |
-| Canonical source tag | [`csharp/v0.25.0`](https://github.com/axisvela/praxo-core/tree/csharp/v0.25.0) |
+| Publication status | published 0.25.0 on NuGet; source tag csharp/v0.26.0; portable configuration; Praxo.Core.Kelivela 0.1.0 published |
+| Canonical source tag | `csharp/v0.26.0` (staged, not created) |
 | Tier | Core |
-| Contract | `SPEC_VERSION` `0.4.0` |
+| Contract | `SPEC_VERSION` `0.5.0` |
 | Documentation | https://axisvela.github.io/praxo-core/languages/csharp/ |
 | License | MIT |
 
@@ -51,7 +51,7 @@ See the [full C# README](language/csharp/README.md) for complete installation, b
 | MCP client | native | `Praxo.Core.Adapters.McpClient`; stdio, plus `McpStreamableHttpTransport` for Streamable HTTP 2025-03-26 |
 | Harmovela sink | native | `Praxo.Core.HarmovelaSink` |
 | OpenTelemetry sink | native (transport seam) | `Praxo.Core.OtelSink` and `OtelMetrics`; caller supplies OTLP/HTTP transport |
-| Subagent delegation | native | `Praxo.Core.Delegation.SubagentManager` |
+| Subagent delegation | native (governed) | `Praxo.Core.Delegation.GovernedDelegation04`; shared request/result/task DTOs; legacy `SubagentManager` removed |
 | Retriever | native | `Praxo.Core.Retriever.Document` and `Retriever` |
 
 ## Examples

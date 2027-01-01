@@ -11,12 +11,12 @@ PRAXO-CORE（praxo-core、praxocore）是一个可嵌入、MIT 许可的 Agent �
 | 包名 | `Praxo.Core` |
 | 注册表 | [NuGet](https://www.nuget.org/packages/Praxo.Core) |
 | 安装 | `dotnet add package Praxo.Core` |
-| 当前源码版本 | `0.25.0` |
+| 当前源码版本 | `0.26.0` |
 | 注册表发布 | 已发布 |
-| 发布状态 | published 0.25.0 on NuGet; source tag csharp/v0.25.0; portable configuration; Praxo.Core.Kelivela 0.1.0 published |
-| 规范源码标签 | [`csharp/v0.25.0`](https://github.com/axisvela/praxo-core/tree/csharp/v0.25.0) |
+| 发布状态 | published 0.25.0 on NuGet; source tag csharp/v0.26.0; portable configuration; Praxo.Core.Kelivela 0.1.0 published |
+| 规范源码标签 | `csharp/v0.26.0`（暂存，尚未创建） |
 | 层级 | Core |
-| 契约 | `SPEC_VERSION` `0.4.0` |
+| 契约 | `SPEC_VERSION` `0.5.0` |
 | 文档 | [中文文档](https://axisvela.github.io/praxo-core/zh-CN/languages/csharp/) / [English](https://axisvela.github.io/praxo-core/languages/csharp/) |
 | 许可证 | MIT |
 
@@ -40,7 +40,7 @@ dotnet add package Praxo.Core
 | MCP client | native | `Praxo.Core.Adapters.McpClient`; stdio, plus `McpStreamableHttpTransport` for Streamable HTTP 2025-03-26 |
 | Harmovela sink | native | `Praxo.Core.HarmovelaSink` |
 | OpenTelemetry sink | native (transport seam) | `Praxo.Core.OtelSink` and `OtelMetrics`; caller supplies OTLP/HTTP transport |
-| Subagent delegation | native | `Praxo.Core.Delegation.SubagentManager` |
+| Subagent delegation | native (governed) | `Praxo.Core.Delegation.GovernedDelegation04`; shared request/result/task DTOs; legacy `SubagentManager` removed |
 | Retriever | native | `Praxo.Core.Retriever.Document` and `Retriever` |
 
 ## 示例与教程
