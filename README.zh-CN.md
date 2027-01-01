@@ -13,8 +13,8 @@ PRAXO-CORE（praxo-core、praxocore）是一个可嵌入、MIT 许可的 Agent �
 | 安装 | `dotnet add package Praxo.Core` |
 | 当前源码版本 | `0.26.1` |
 | 注册表发布 | 已发布 |
-| 发布状态 | published 0.25.0 on NuGet; source tag csharp/v0.26.1; portable configuration; Praxo.Core.Kelivela 0.1.0 published |
-| 规范源码标签 | `csharp/v0.26.1`（暂存，尚未创建） |
+| 发布状态 | published 0.26.1 on NuGet; source tag csharp/v0.26.1; portable configuration; Praxo.Core.Kelivela 0.1.0 published |
+| 规范源码标签 | [`csharp/v0.26.1`](https://github.com/axisvela/praxo-core/tree/csharp/v0.26.1) |
 | 层级 | Core |
 | 契约 | `SPEC_VERSION` `0.5.0` |
 | 文档 | [中文文档](https://axisvela.github.io/praxo-core/zh-CN/languages/csharp/) / [English](https://axisvela.github.io/praxo-core/languages/csharp/) |
